@@ -36,3 +36,9 @@ pnpm-debug.log*
 
 # Build artifacts
 **/coverage/
+
+# Git backups
+**/.git.bak/
+
+**/out/
+
